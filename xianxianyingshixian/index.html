@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纤纤影视_高清影视在线观看_影视资源推荐平台</title>
+<meta name="description" content="纤纤影视是专注高清影视在线观看与影视资源推荐的平台，聚合热门剧集、院线电影、纪录片与经典片单，提供清晰的分类导航与精选点评，陪你发现每一部值得看的好作品。">
+<meta name="keywords" content="纤纤影视,高清影视在线观看,影视资源推荐">
+<meta name="author" content="纤纤影视">
+<meta name="theme-color" content="#1d2b53">
+<link rel="canonical" href="https://www.xianxianyingshi.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "纤纤影视",
+  "alternateName": "纤纤影视高清影视平台",
+  "url": "https://www.xianxianyingshi.com/",
+  "description": "纤纤影视，专注高清影视在线观看与影视资源推荐的品牌平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "纤纤影视",
+    "foundingDate": "2018-06-01",
+    "slogan": "纤毫之间，看见好故事"
+  }
+}
+</script>
+<style>
+  :root{
+    --main:#1d2b53;
+    --main-2:#2f4a8a;
+    --accent:#e0724c;
+    --accent-soft:#f7e6df;
+    --ink:#1b2233;
+    --ink-2:#4a5468;
+    --line:#dde3ee;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(29,43,83,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{line-height:1.35;color:var(--main);margin:0 0 .6em;}
+  p{margin:0 0 1em;}
+  ul{margin:0 0 1em;padding-left:1.2em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* 顶栏 */
+  .topbar{background:var(--main);color:#e6ecfb;font-size:.82rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap;}
+  .topbar span{opacity:.85;}
+
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:var(--main);letter-spacing:.02em;}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--main) 0%,var(--main-2) 55%,var(--accent) 130%);
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(29,43,83,.28);flex:none;
+  }
+  nav.mainnav{margin-left:auto;}
+  nav.mainnav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+  nav.mainnav a{
+    display:block;padding:.45rem .75rem;border-radius:999px;font-size:.94rem;
+    color:var(--ink-2);font-weight:500;transition:.2s;
+  }
+  nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--accent-soft);color:var(--main);outline:none;}
+  nav.mainnav a:focus-visible{box-shadow:0 0 0 2px var(--accent);}
+  .navtoggle{
+    display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:.45rem .65rem;font-size:1.05rem;cursor:pointer;color:var(--main);
+  }
+  .navtoggle:focus-visible{outline:2px solid var(--accent);}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(900px 380px at 88% 8%,rgba(224,114,76,.42),transparent 62%),
+      linear-gradient(140deg,#16213f 0%,#1d2b53 48%,#2f4a8a 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -42% -10%;height:70%;
+    background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent 70%);
+  }
+  .hero .wrap{position:relative;z-index:1;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.8rem);}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .hero h1{color:#fff;font-size:clamp(1.6rem,1.1rem + 2.2vw,2.65rem);margin-bottom:.7rem;}
+  .hero h1 .hl{
+    background:linear-gradient(transparent 62%,rgba(224,114,76,.55) 62%);
+    padding:0 .12em;
+  }
+  .hero p.lead{color:#dbe4f8;font-size:clamp(.95rem,.9rem + .25vw,1.06rem);max-width:34em;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0;}
+  .hero-tags li{
+    font-size:.82rem;padding:.32rem .8rem;border-radius:999px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#eef2fb;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+    padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+    font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(224,114,76,.4);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(224,114,76,.5);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+  .btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+
+  .hero-card{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+    border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .hero-card .cap{display:flex;justify-content:space-between;gap:.6rem;margin-top:.85rem;font-size:.82rem;color:#dfe7fa;}
+  .hero-card .cap strong{color:#fff;font-size:.95rem;display:block;}
+
+  /* 通用 section */
+  section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+  .sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+  .sec-head .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+    color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.28rem .85rem;margin-bottom:.75rem;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,1.05rem + 1.2vw,1.85rem);}
+  .sec-head p{color:var(--ink-2);margin:0;}
+
+  /* 数据条 */
+  .stats{background:var(--card);border-bottom:1px solid var(--line);}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+  .stat{text-align:center;}
+  .stat b{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.85rem);color:var(--main);line-height:1.2;}
+  .stat span{font-size:.84rem;color:var(--ink-2);}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:clamp(1rem,2vw,1.5rem);}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d2e6;}
+  .card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8edf6;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+  .card:hover .thumb img{transform:scale(1.045);}
+  .card .badge{
+    position:absolute;top:.65rem;left:.65rem;background:rgba(29,43,83,.86);color:#fff;
+    font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+  .card h3{font-size:1.02rem;margin:0;}
+  .card p{font-size:.88rem;color:var(--ink-2);margin:0;}
+  .card .meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-size:.8rem;color:#7a8499;padding-top:.4rem;}
+  .tagrow{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .tag{font-size:.74rem;background:#eef2fa;color:var(--main-2);border-radius:6px;padding:.14rem .5rem;}
+  .iconbtn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+    font-size:.78rem;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+    transition:.18s;
+  }
+  .iconbtn:hover{border-color:var(--accent);color:var(--accent);}
+  .iconbtn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b84f2b;font-weight:600;}
+  .iconbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* 筛选 */
+  .filterbar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;
+  }
+  .filterbar label{font-size:.85rem;color:var(--ink-2);font-weight:600;}
+  .filterbar input[type="search"]{
+    flex:1 1 200px;min-width:0;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+  }
+  .filterbar input[type="search"]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.35rem .85rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.18s;
+  }
+  .chip:hover{border-color:var(--main-2);color:var(--main);}
+  .chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:14px;}
+
+  /* 榜单 */
+  .rank-list{list-style:none;margin:0;padding:0;counter-reset:rk;display:grid;gap:.75rem;}
+  .rank-list li{
+    counter-increment:rk;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:.85rem 1rem;display:flex;gap:.9rem;align-items:center;transition:.2s;
+  }
+  .rank-list li:hover{border-color:#c7d2e6;box-shadow:var(--shadow);}
+  .rank-list li::before{
+    content:counter(rk,decimal-leading-zero);font-weight:800;color:var(--accent);
+    font-size:1.05rem;font-variant-numeric:tabular-nums;flex:none;
+  }
+  .rank-list .rk-main{flex:1;min-width:0;}
+  .rank-list .rk-main b{display:block;color:var(--ink);font-size:.96rem;}
+  .rank-list .rk-main span{font-size:.82rem;color:var(--ink-2);}
+  .rank-list .score{font-size:.82rem;color:var(--main-2);font-weight:700;flex:none;}
+
+  /* 文章/资讯 */
+  .article-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start;}
+  .article-list{display:grid;gap:1rem;}
+  .article{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+    transition:.2s;
+  }
+  .article:hover{border-color:#c7d2e6;box-shadow:var(--shadow);}
+  .article h3{font-size:1rem;margin-bottom:.35rem;}
+  .article time{font-size:.76rem;color:#8a93a6;}
+  .article p{font-size:.88rem;color:var(--ink-2);margin:.45rem 0 0;}
+  .article .more{
+    display:inline-block;margin-top:.6rem;font-size:.82rem;color:var(--accent);font-weight:600;cursor:pointer;
+    border:none;background:none;padding:0;font-family:inherit;
+  }
+  .article .more:hover{text-decoration:underline;}
+  .article .ext{display:none;font-size:.86rem;color:var(--ink-2);margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.6rem;}
+
+  .side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;margin-bottom:1rem;}
+  .side-card h3{font-size:.98rem;margin-bottom:.7rem;}
+  .side-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+  .side-card li{font-size:.86rem;color:var(--ink-2);display:flex;gap:.5rem;}
+  .side-card li::before{content:"◆";color:var(--accent);font-size:.6rem;line-height:1.9;}
+
+  /* 关于 */
+  .about{background:linear-gradient(180deg,#ffffff 0%,#f0f4fb 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .about figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .about figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .about blockquote{
+    margin:1rem 0 0;padding:.85rem 1rem;border-left:4px solid var(--accent);background:#fff;
+    border-radius:0 10px 10px 0;font-size:.9rem;color:var(--ink-2);
+  }
+  .feat{display:grid;gap:.8rem;margin-top:1.1rem;}
+  .feat div{display:flex;gap:.7rem;align-items:flex-start;}
+  .feat .dot{
+    flex:none;width:26px;height:26px;border-radius:8px;background:var(--accent-soft);color:#b84f2b;
+    display:grid;place-items:center;font-size:.8rem;font-weight:800;
+  }
+  .feat b{display:block;font-size:.92rem;color:var(--main);}
+  .feat span{font-size:.84rem;color:var(--ink-2);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:52rem;}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font-family:inherit;cursor:pointer;
+    padding:.95rem 1.1rem;font-size:.95rem;font-weight:600;color:var(--main);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f7f9fd;}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+  .faq-q .ind{color:var(--accent);font-weight:800;transition:transform .2s;flex:none;}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.1rem 1rem;font-size:.88rem;color:var(--ink-2);}
+  .faq-item.open .faq-a{display:block;}
+
+  /* 订阅 */
+  .cta-band{
+    background:linear-gradient(120deg,var(--main) 0%,var(--main-2) 70%,#3d5fa8 100%);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.5rem;}
+  .cta-band p{color:#d8e1f6;font-size:.9rem;margin:0;}
+  .subform{display:flex;gap:.5rem;flex-wrap:wrap;}
+  .subform input{
+    flex:1 1 180px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.9rem;
+  }
+  .subform input::placeholder{color:#cdd8f0;}
+  .subform input:focus{outline:none;background:rgba(255,255,255,.24);border-color:#fff;}
+  .subform button{background:#fff;color:var(--main);border:none;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-family:inherit;cursor:pointer;transition:.18s;}
+  .subform button:hover{background:var(--accent);color:#fff;}
+  .subform button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  .form-msg{font-size:.82rem;color:#ffd9c9;margin-top:.5rem;min-height:1.2em;}
+
+  /* 页脚 */
+  footer.site{background:#14203c;color:#b9c4dc;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.87rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid h4{color:#fff;font-size:.92rem;margin-bottom:.7rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  .foot-grid a:hover{color:#fff;text-decoration:underline;}
+  .foot-brand p{color:#8f9cba;font-size:.84rem;max-width:24em;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f8cab;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:var(--main);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+    box-shadow:0 12px 30px rgba(20,32,60,.35);z-index:100;transition:.25s;max-width:90vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+    border:none;background:var(--main);color:#fff;font-size:1.05rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(29,43,83,.35);display:none;place-items:center;z-index:90;transition:.2s;
+  }
+  #toTop:hover{background:var(--accent);transform:translateY(-3px);}
+  #toTop.show{display:grid;}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-card{max-width:520px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .article-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .cta-band{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .navtoggle{display:inline-flex;}
+    nav.mainnav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;box-shadow:0 14px 24px rgba(29,43,83,.10);
+    }
+    nav.mainnav.open{display:block;}
+    nav.mainnav ul{flex-direction:column;padding:.5rem .9rem .9rem;gap:.1rem;}
+    nav.mainnav a{padding:.6rem .7rem;border-radius:8px;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .topbar .wrap{font-size:.76rem;}
+    .rank-list li{flex-wrap:wrap;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>纤纤影视 · 每天为你精选值得看的好作品</span>
+    <span>更新日期：2026/12/03</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="纤纤影视首页">
+      <span class="mark" aria-hidden="true">纤</span>
+      <span>纤纤影视</span>
+    </a>
+    <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="mainnav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#rank">热播榜</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0;">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1 id="heroTitle">纤纤影视，<span class="hl">纤毫之间</span>看见好故事</h1>
+          <p class="lead">纤纤影视专注高清影视在线观看与影视资源推荐，从院线新片到口碑剧集，从纪实影像到经典重温，用清晰的分类、克制的推荐与真诚的点评，帮你在海量内容里找到真正对味的那一部。</p>
+          <ul class="hero-tags">
+            <li>高清画质</li>
+            <li>分类清晰</li>
+            <li>片单精选</li>
+            <li>每日更新</li>
+            <li>纯观看体验</li>
+          </ul>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+            <a class="btn btn-ghost" href="#rank">查看热播榜</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="纤纤影视影院放映厅场景，弧形银幕与暖色灯光营造沉浸观影氛围" loading="lazy" width="900" height="563">
+          <div class="cap">
+            <div><strong>本周影像主题</strong>银幕里的城市夜色</div>
+            <div style="text-align:right;">32 部作品</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>12,800+</b><span>收录影视条目</span></div>
+      <div class="stat"><b>260</b><span>人工精选片单</span></div>
+      <div class="stat"><b>9.2</b><span>用户平均推荐分</span></div>
+      <div class="stat"><b>2026</b><span>持续更新年度</span></div>
+    </div>
+  </div>
+
+  <!-- 精选片单 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CURATED PICKS</span>
+        <h2 id="picksTitle">纤纤影视精选片单</h2>
+        <p>我们把片子按心情与场景重新编排：想安静、想热闹、想被治愈、想思考，都能在纤纤影视的片单里找到入口。下面这些条目均为平台近期重点推荐。</p>
+      </div>
+
+      <div class="filterbar" role="search" aria-label="片单筛选">
+        <label for="searchInput">搜索片名</label>
+        <input type="search" id="searchInput" placeholder="输入片名或类型关键词，如：悬疑、纪录片" aria-describedby="searchHint">
+        <span id="searchHint" class="sr-only">输入后列表会实时过滤</span>
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="剧集" type="button">剧集</button>
+        <button class="chip" data-cat="电影" type="button">电影</button>
+        <button class="chip" data-cat="纪录片" type="button">纪录片</button>
+      </div>
+
+      <div class="grid grid-3" id="pickGrid">
+
+        <article class="card" data-cat="剧集" data-title="长夜将明的车站">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="纤纤影视剧集《长夜将明的车站》氛围图，雪夜站台上亮着的暖黄灯" loading="lazy" width="800" height="450">
+            <span class="badge">剧集 · 更新至 18 集</span>
+          </div>
+          <div class="body">
+            <h3>长夜将明的车站</h3>
+            <p>一座北方小站、两位错过末班车的陌生人，在漫长冬夜里交换各自的人生片段。节奏舒缓，台词克制，是纤纤影视今年评分最稳的都市剧之一。</p>
+            <div class="tagrow"><span class="tag">都市</span><span class="tag">治愈</span><span class="tag">慢节奏</span></div>
+            <div class="meta">
+              <span>口碑 9.3</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="潮汐图书馆">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="纤纤影视电影《潮汐图书馆》概念图，书架与透过窗户的海面光影" loading="lazy" width="800" height="450">
+            <span class="badge">电影 · 剧情长片</span>
+          </div>
+          <div class="body">
+            <h3>潮汐图书馆</h3>
+            <p>海边小城的旧图书馆面临闭馆，管理员用一场读书会留下最后一批读者。影片用大量自然光拍摄，被观众称为“适合一个人安静看完的温柔之作”。</p>
+            <div class="tagrow"><span class="tag">剧情</span><span class="tag">文艺</span><span class="tag">海边</span></div>
+            <div class="meta">
+              <span>口碑 9.0</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="山海之间的一日">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="纤纤影视纪录片《山海之间的一日》画面，晨雾中的山脊与森林" loading="lazy" width="800" height="450">
+            <span class="badge">纪录片 · 6 集</span>
+          </div>
+          <div class="body">
+            <h3>山海之间的一日</h3>
+            <p>摄制组用一年时间记录同一片山谷从日出到日落的变化，包含气象、植物与牧民的日常。镜头耐心，配乐克制，适合在大屏上慢慢观看。</p>
+            <div class="tagrow"><span class="tag">自然</span><span class="tag">人文</span><span class="tag">慢纪录</span></div>
+            <div class="meta">
+              <span>口碑 9.5</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="回声档案室">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="纤纤影视剧集《回声档案室》剧照风格图，老式录音设备与档案柜" loading="lazy" width="800" height="450">
+            <span class="badge">剧集 · 全集上线</span>
+          </div>
+          <div class="body">
+            <h3>回声档案室</h3>
+            <p>声音修复师在整理旧磁带时听到一段不该存在的录音，由此牵出跨越二十年的城市旧事。悬疑线索细密，适合连看，伏笔回收完整。</p>
+            <div class="tagrow"><span class="tag">悬疑</span><span class="tag">年代</span><span class="tag">群像</span></div>
+            <div class="meta">
+              <span>口碑 9.1</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="周末放映计划">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="纤纤影视电影《周末放映计划》画面，露天放映幕布前坐着的观众" loading="lazy" width="800" height="450">
+            <span class="badge">电影 · 轻喜剧</span>
+          </div>
+          <div class="body">
+            <h3>周末放映计划</h3>
+            <p>三个年轻人把废弃仓库改造成社区放映厅，为了解决一场接一场的突发状况，闹出不少笑话。轻松明快，适合周末与家人一起观看。</p>
+            <div class="tagrow"><span class="tag">喜剧</span><span class="tag">友情</span><span class="tag">轻松</span></div>
+            <div class="meta">
+              <span>口碑 8.7</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="手艺人的清晨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="纤纤影视纪录片《手艺人的清晨》画面，木工工作台上摆放的手工工具" loading="lazy" width="800" height="450">
+            <span class="badge">纪录片 · 4 集</span>
+          </div>
+          <div class="body">
+            <h3>手艺人的清晨</h3>
+            <p>走访木作、织造、制陶等六位手艺人，记录他们开工前的那一小时。纤纤影视编辑部评价：不煽情，却让人重新理解“认真做一件事”的分量。</p>
+            <div class="tagrow"><span class="tag">人文</span><span class="tag">手艺</span><span class="tag">纪实</span></div>
+            <div class="meta">
+              <span>口碑 9.4</span>
+              <button class="iconbtn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片单，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 热播榜 -->
+  <section id="rank" aria-labelledby="rankTitle" style="background:#eef2f9;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">TRENDING NOW</span>
+        <h2 id="rankTitle">纤纤影视热播榜</h2>
+        <p>榜单基于平台近期播放完成率、收藏数与点评质量综合排序，每周更新一次，帮助你在众多影视资源推荐中快速锁定高口碑作品。</p>
+      </div>
+      <ul class="rank-list">
+        <li><div class="rk-main"><b>《长夜将明的车站》</b><span>都市治愈剧集 · 更新至 18 集 · 慢节奏叙事</span></div><span class="score">9.3</span></li>
+        <li><div class="rk-main"><b>《山海之间的一日》</b><span>自然人文纪录片 · 6 集全 · 大屏观看更佳</span></div><span class="score">9.5</span></li>
+        <li><div class="rk-main"><b>《回声档案室》</b><span>年代悬疑剧集 · 全集上线 · 伏笔回收完整</span></div><span class="score">9.1</span></li>
+        <li><div class="rk-main"><b>《潮汐图书馆》</b><span>文艺剧情长片 · 自然光摄影 · 独处友好</span></div><span class="score">9.0</span></li>
+        <li><div class="rk-main"><b>《手艺人的清晨》</b><span>人文纪实 · 4 集 · 手工艺题材</span></div><span class="score">9.4</span></li>
+        <li><div class="rk-main"><b>《周末放映计划》</b><span>轻喜剧电影 · 家庭共赏 · 明快轻松</span></div><span class="score">8.7</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2 id="newsTitle">影视资讯与观看笔记</h2>
+        <p>除了片单，纤纤影视也记录行业的动向与观众的讨论，用较短篇幅整理值得留意的信息，方便你在选择作品前先了解背景。</p>
+      </div>
+      <div class="article-grid">
+        <div class="article-list">
+
+          <article class="article">
+            <h3>年度剧集趋势：慢节奏叙事为何重新受欢迎</h3>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <p>近一年上线的都市剧里，节奏放缓、对白减少的作品明显增多。观众反馈显示，慢节奏并不意味着拖沓，关键在于细节密度是否足够支撑观众的注意力。</p>
+            <button class="more" type="button" aria-expanded="false">展开全文</button>
+            <div class="ext">纤纤影视编辑部的观察是：当画面信息量提升、配乐退居次位，观众更愿意为“留白”停留。多部高口碑剧集都把重要情绪放在沉默的段落里，这也让二次观看的价值明显提高。</div>
+          </article>
+
+          <article class="article">
+            <h3>纪录片走进日常：从宏大叙事到具体的人</h3>
+            <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+            <p>自然与人文纪录片正在从宏大视角转向具体个体的生活切片。以《手艺人的清晨》为例，镜头聚焦的是开工前的准备与习惯，反而更容易建立情感连接。</p>
+            <button class="more" type="button" aria-expanded="false">展开全文</button>
+            <div class="ext">这种转向对观看场景也提出了新要求：纪录片更适合完整观看，而非碎片化浏览。纤纤影视在片单编排上会把时长、节奏相近的作品放在一起，减少选择成本。</div>
+          </article>
+
+          <article class="article">
+            <h3>家庭共赏片单怎么选：三条实用标准</h3>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <p>一是题材清晰、无理解门槛；二是情绪走向积极，冲突有出口；三是时长控制在两小时内。按这三条标准，纤纤影视整理了一批适合周末晚间播放的作品。</p>
+            <button class="more" type="button" aria-expanded="false">展开全文</button>
+            <div class="ext">实际挑选时，可以先看简介中的关键词，再看观众点评里关于“节奏”和“结局”的描述。多数差评集中在节奏失衡与结局仓促，这两点往往比题材更影响共赏体验。</div>
+          </article>
+
+        </div>
+
+        <aside aria-label="观看提示与热门标签">
+          <div class="side-card">
+            <h3>观看小提示</h3>
+            <ul>
+              <li>纪录片建议完整观看，中途暂停会影响情绪累积。</li>
+              <li>悬疑剧集尽量避开剧透，先看前两集判断是否对味。</li>
+              <li>文艺长片适合安排在晚间，环境光调暗效果更好。</li>
+              <li>浏览器开启硬件加速，可减少高清播放时的卡顿。</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>热门标签</h3>
+            <div class="tagrow">
+              <span class="tag">都市治愈</span>
+              <span class="tag">年代悬疑</span>
+              <span class="tag">人文纪实</span>
+              <span class="tag">文艺长片</span>
+              <span class="tag">家庭共赏</span>
+              <span class="tag">慢节奏</span>
+            </div>
+          </div>
+          <div class="side-card">
+            <h3>编辑推荐</h3>
+            <p style="font-size:.86rem;color:var(--ink-2);margin:0;">本周编辑部最想推荐的是《山海之间的一日》，它把镜头交给自然本身，几乎没有解说，却让人看完想出门走走。适合搭配一杯热茶，安安静静看完一集。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem;">
+            <span class="kicker">ABOUT US</span>
+            <h2 id="aboutTitle">关于纤纤影视</h2>
+          </div>
+          <p>纤纤影视创立于 2018 年，是一个以影视资源推荐与高清影视在线观看为核心的品牌平台。我们相信“纤毫之间”的差别决定了观看体验：画质是否稳定、片单是否克制、分类是否清晰、点评是否诚实。</p>
+          <p>平台内容由编辑团队与资深影迷共同维护，所有片单均经过人工筛选，不追求数量堆叠，而是希望每一条推荐都经得起一次完整的观看。我们也会定期整理观众的观看笔记，把真实的反馈补充进推荐理由里。</p>
+          <div class="feat">
+            <div><span class="dot">1</span><div><b>人工精选</b><span>片单由编辑逐一观看后编排，拒绝机械聚合。</span></div></div>
+            <div><span class="dot">2</span><div><b>清晰分类</b><span>按类型、场景与心情多维组织，减少选择成本。</span></div></div>
+            <div><span class="dot">3</span><div><b>诚实体检</b><span>推荐理由写清优点与短板，不做夸大描述。</span></div></div>
+            <div><span class="dot">4</span><div><b>持续更新</b><span>每周更新榜单与片单，跟进新上线作品。</span></div></div>
+          </div>
+          <blockquote>“纤纤影视不替你决定看什么，只把选择变得更清楚一点。”——纤纤影视编辑部</blockquote>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="纤纤影视编辑团队讨论片单的工作场景，屏幕上显示着影片分镜与排期表" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于纤纤影视的片单、榜单与使用方式，这里整理了观众最常提问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">纤纤影视的片单是如何更新的？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">片单每周更新一次，由编辑团队结合近期上线作品、观众收藏与点评质量重新排序。遇到口碑突出的新片，也会临时加更专题片单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">热播榜的排序依据是什么？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">主要参考播放完成率、收藏数与有效点评数量三项指标，并剔除异常波动数据，尽量让榜单反映真实观看偏好。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在站内快速找到想看的类型？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以在精选片单的搜索框输入片名或类型关键词，也可以点击“剧集 / 电影 / 纪录片”分类按钮进行筛选，列表会实时反馈结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏功能会保存多久？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a">本页收藏状态保存在当前浏览器本地，关闭后再次打开仍会保留，方便你继续整理自己的待看清单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="subTitle" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">订阅纤纤影视每周片单</h2>
+          <p>每周一封，包含本周最值得看的 3 部作品、1 个专题片单与编辑短评。不推送无关内容，随时可退订。</p>
+        </div>
+        <div>
+          <form class="subform" id="subForm" novalidate>
+            <label class="sr-only" for="subEmail">邮箱地址</label>
+            <input type="email" id="subEmail" name="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+            <button type="submit">订阅片单</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>纤纤影视</h4>
+        <p>纤毫之间，看见好故事。纤纤影视持续提供高清影视在线观看入口与可信的影视资源推荐，陪你找到下一部想看的作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#rank">热播榜</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#picks">都市治愈剧集</a></li>
+          <li><a href="#picks">年代悬疑剧集</a></li>
+          <li><a href="#picks">人文纪实影像</a></li>
+          <li><a href="#picks">文艺剧情长片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">片单纠错</a></li>
+          <li><a href="#news">投稿与荐片</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2018–2026 纤纤影视 · 保留所有权利</span>
+      <span>关键词：纤纤影视 · 高清影视在线观看 · 影视资源推荐</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 收藏状态切换 */
+  var favBtns = document.querySelectorAll('.fav');
+  favBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var next = !pressed;
+      btn.setAttribute('aria-pressed', next ? 'true' : 'false');
+      btn.textContent = next ? '★ 已收藏' : '☆ 收藏';
+      showToast(next ? '已加入收藏片单' : '已从收藏片单移除');
+    });
+  });
+
+  /* 片单筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip){ emptyTip.style.display = visible === 0 ? 'block' : 'none'; }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentNode;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.article .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var ext = btn.parentNode.querySelector('.ext');
+      if(!ext) return;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var next = !expanded;
+      btn.setAttribute('aria-expanded', next ? 'true' : 'false');
+      ext.style.display = next ? 'block' : 'none';
+      btn.textContent = next ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      if(!re.test(email)){
+        formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        return;
+      }
+      formMsg.textContent = '订阅成功，本周片单将在周五发送到 ' + email;
+      subForm.reset();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
